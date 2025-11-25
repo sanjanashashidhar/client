@@ -1,0 +1,77 @@
+/* Favorites Page Styles */
+
+/* Dark mode overrides for Favorites page */
+body.dark-mode .card {
+  background: var(--card-bg);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .card:hover {
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3) !important;
+  transform: translateY(-4px);
+}
+
+body.dark-mode .card-title {
+  color: #F5F5F5 !important;
+}
+
+body.dark-mode .card-body p {
+  color: #B0B0B0 !important;
+}
+
+body.dark-mode .text-center h3 {
+  color: #F5F5F5;
+}
+
+body.dark-mode .text-center p {
+  color: #B0B0B0 !important;
+}
+
+/* Card hover effect */
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Button styles */
+.btn-primary {
+  background: linear-gradient(135deg, #FF6B35, #E55A2B);
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #E55A2B, #CC5529);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 107, 53, 0.3);
+}
+
+.btn-outline-danger {
+  border: 2px solid #dc3545;
+  color: #dc3545;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background: #dc3545;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Loading state */
+.spinner-border {
+  border-color: #FF6B35;
+  border-right-color: transparent !important;
+}
+
+body.dark-mode .spinner-border {
+  border-color: #FF7D4D;
+  border-right-color: transparent !important;
+}
